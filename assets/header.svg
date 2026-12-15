@@ -1,0 +1,162 @@
+<svg width="840" height="248" viewBox="0 0 840 248" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CHAVY // Backend &amp; Systems Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="840" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#283732" />
+      <stop offset="60%" stop-color="#2E3E39" />
+      <stop offset="100%" stop-color="#23302C" />
+    </linearGradient>
+    <linearGradient id="wave-stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#708476" stop-opacity="0.1" />
+      <stop offset="45%" stop-color="#B96F45" stop-opacity="0.9" />
+      <stop offset="80%" stop-color="#B59059" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#EEE6D5" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EEE6D5" stop-opacity="0" />
+      <stop offset="50%" stop-color="#EEE6D5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#EEE6D5" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="840" height="248" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Mono', 'JetBrains Mono', 'SF Mono', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .orbit-slow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinSlow 28s linear infinite;
+      }
+      .orbit-rev {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinRev 20s linear infinite;
+      }
+      .wave-flow {
+        stroke-dasharray: 280;
+        stroke-dashoffset: 280;
+        animation: drawWave 4.5s ease-in-out infinite;
+      }
+      .beacon-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseRing 2.6s ease-out infinite;
+      }
+      .light-sweep {
+        animation: lightSweep 8s ease-in-out infinite;
+      }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes drawWave {
+        0% { stroke-dashoffset: 280; opacity: 0.2; }
+        40% { stroke-dashoffset: 0; opacity: 1; }
+        75% { stroke-dashoffset: 0; opacity: 0.85; }
+        100% { stroke-dashoffset: -280; opacity: 0.15; }
+      }
+      @keyframes pulseRing {
+        0% { transform: scale(1); opacity: 0.75; }
+        100% { transform: scale(3); opacity: 0; }
+      }
+      @keyframes lightSweep {
+        0%, 15% { transform: translateX(-220px); }
+        85%, 100% { transform: translateX(960px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit-slow, .orbit-rev, .wave-flow, .beacon-ring, .light-sweep { animation: none !important; }
+        .wave-flow { stroke-dashoffset: 0 !important; opacity: 0.7 !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Deep forest matte canvas -->
+    <rect width="840" height="248" fill="url(#bg-grad)" />
+
+    <!-- Subtle architectural hairlines -->
+    <line x1="560" y1="0" x2="560" y2="245" stroke="#EEE6D5" stroke-opacity="0.06" />
+    <line x1="0" y1="192" x2="840" y2="192" stroke="#EEE6D5" stroke-opacity="0.09" />
+
+    <!-- Soft sweeping sheen -->
+    <rect class="light-sweep" x="0" y="0" width="180" height="245" fill="url(#sweep)" />
+
+    <!-- Right kinetic architectural instrument (subtle orbital rings + latency pulse) -->
+    <g transform="translate(700, 98)">
+      <!-- Outer static crosshair -->
+      <line x1="-88" y1="0" x2="88" y2="0" stroke="#EEE6D5" stroke-opacity="0.06" />
+      <line x1="0" y1="-78" x2="0" y2="78" stroke="#EEE6D5" stroke-opacity="0.06" />
+      <!-- Rotating dashed orbit -->
+      <circle class="orbit-slow" cx="0" cy="0" r="68" stroke="#EEE6D5" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6" />
+      <!-- Inner counter-rotating arc -->
+      <circle class="orbit-rev" cx="0" cy="0" r="46" stroke="#B96F45" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="36 18 10 24" />
+      <!-- Center core -->
+      <circle cx="0" cy="0" r="24" fill="#23302C" stroke="#EEE6D5" stroke-opacity="0.18" />
+      <text x="0" y="4" text-anchor="middle" fill="#EEE6D5" fill-opacity="0.85" class="mono" font-size="11" font-weight="700" letter-spacing="1.5">009</text>
+      <!-- Tiny accent node -->
+      <circle cx="46" cy="0" r="2.5" fill="#B96F45" />
+    </g>
+
+    <!-- Animated eBPF / telemetry waveform along right-bottom -->
+    <path class="wave-flow" d="M 578 168 L 618 168 L 628 152 L 638 176 L 648 144 L 660 168 L 716 168 L 724 158 L 732 172 L 742 168 L 810 168"
+          stroke="url(#wave-stroke)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(48, 38)">
+      <!-- Status eyebrow -->
+      <circle class="beacon-ring" cx="4" cy="5" r="3" stroke="#B96F45" stroke-width="1" />
+      <circle cx="4" cy="5" r="2.5" fill="#B96F45" />
+      <text x="18" y="9" fill="#EEE6D5" fill-opacity="0.62" class="mono" font-size="11" letter-spacing="2">
+        @CHAVY7  ·  GITHUB PROFILE
+      </text>
+
+      <!-- Clean bold wordmark -->
+      <text x="0" y="72" fill="#F8F3E8" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2">
+        Chavy
+      </text>
+
+      <!-- Role subtitle -->
+      <text x="0" y="102" fill="#EEE6D5" fill-opacity="0.82" class="sans" font-size="15" font-weight="400" letter-spacing="0.4">
+        后端工程 · AI 工作流与自动化 · 开发者工具
+      </text>
+
+      <!-- Subtle descriptor -->
+      <text x="0" y="128" fill="#8D9C92" class="mono" font-size="11.5" letter-spacing="0.3">
+        Maintainable systems &amp; tools in Go, Python, TypeScript &amp; Rust.
+      </text>
+    </g>
+
+    <!-- Integrated Bottom Telemetry Bar (10-point Language Scale) -->
+    <g transform="translate(48, 210)">
+      <text x="0" y="12" fill="#8D9C92" class="mono" font-size="10.5" letter-spacing="1.4">SKILLS</text>
+
+      <!-- Go 6/10 -->
+      <rect x="64" y="5" width="8" height="8" fill="#708476" />
+      <text x="79" y="13" fill="#EEE6D5" class="mono" font-size="11.5" font-weight="600">Go</text>
+      <text x="102" y="13" fill="#8D9C92" class="mono" font-size="10.5">6/10</text>
+
+      <!-- Python 4/10 -->
+      <rect x="150" y="5" width="8" height="8" fill="#B59059" />
+      <text x="165" y="13" fill="#EEE6D5" class="mono" font-size="11.5" font-weight="600">Python</text>
+      <text x="217" y="13" fill="#8D9C92" class="mono" font-size="10.5">4/10</text>
+
+      <!-- TS 4/10 -->
+      <rect x="266" y="5" width="8" height="8" fill="#B96F45" />
+      <text x="281" y="13" fill="#EEE6D5" class="mono" font-size="11.5" font-weight="600">TS</text>
+      <text x="304" y="13" fill="#8D9C92" class="mono" font-size="10.5">4/10</text>
+
+      <!-- Rust 2/10 -->
+      <rect x="352" y="5" width="8" height="8" fill="#8D9C92" />
+      <text x="367" y="13" fill="#EEE6D5" class="mono" font-size="11.5" font-weight="600">Rust</text>
+      <text x="404" y="13" fill="#8D9C92" class="mono" font-size="10.5">2/10</text>
+
+      <!-- Right link -->
+      <text x="744" y="13" text-anchor="end" fill="#B96F45" class="mono" font-size="11" font-weight="600" letter-spacing="0.6">
+        chavy.net  ·  ccao33282@gmail.com
+      </text>
+    </g>
+
+    <!-- Signature 3-color hairline -->
+    <rect x="0" y="245" width="280" height="3" fill="#708476" />
+    <rect x="280" y="245" width="280" height="3" fill="#B59059" />
+    <rect x="560" y="245" width="280" height="3" fill="#8D9C92" />
+  </g>
+</svg>
