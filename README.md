@@ -19,7 +19,10 @@
 ### 开源项目 · Open Source
 
 <!-- PUBLIC-REPOS:START -->
-> 公开仓库由 GitHub Actions 自动同步；后续上传的 Public 开源项目会自动列在此处。
+| 项目 | 简介 | 语言 | Stars |
+| :--- | :--- | :--- | :---: |
+| **[go-clean-architecture](https://github.com/chavy7/go-clean-architecture)** | 基于整洁架构 (Clean Architecture)与DDD (领域驱动设计)的生产级 Golang 微服务脚手架 | `Go` | 0 |
+| **[ops-hub](https://github.com/chavy7/ops-hub)** | OpsHub 是一个基于 Go 和 React 构建的轻量级运维管理平台，提供服务发布、主机与容器管理、资源监控、日志检索、数据备份及通知推送等功能。 | `Go` | 0 |
 <!-- PUBLIC-REPOS:END -->
 
 <br />
